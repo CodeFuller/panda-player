@@ -97,7 +97,7 @@ namespace PandaPlayer.ViewModels
 					};
 				}
 
-				if (SongItems.Any())
+				if (SongItems.Count > 0)
 				{
 					yield return new CommandMenuItem(() => ClearPlaylist(CancellationToken.None))
 					{

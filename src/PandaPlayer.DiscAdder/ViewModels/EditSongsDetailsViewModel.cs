@@ -11,7 +11,7 @@ namespace PandaPlayer.DiscAdder.ViewModels
 	{
 		public string Name => "Edit Songs Details";
 
-		public bool DataIsReady => Songs.Any();
+		public bool DataIsReady => Songs.Count > 0;
 
 		public ObservableCollection<SongViewItem> Songs { get; private set; }
 

@@ -14,7 +14,7 @@ namespace PandaPlayer.DiscAdder.ViewModels.SourceContent
 
 		public ObservableCollection<ActualDiscTreeItem> Discs { get; } = new();
 
-		public bool ContentIsIncorrect => !Discs.Any() || Discs.Any(x => x.ContentIsIncorrect);
+		public bool ContentIsIncorrect => Discs.Count == 0 || Discs.Any(x => x.ContentIsIncorrect);
 
 		public ActualContentViewModel(IMessenger messenger)
 		{
