@@ -253,3 +253,5 @@ paket-files/
 
 # Specific debug settings used during development
 **/90-DebugSettings.json
+
+.agents/
