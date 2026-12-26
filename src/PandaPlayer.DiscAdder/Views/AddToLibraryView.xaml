@@ -3,9 +3,9 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-             xmlns:interfaces="clr-namespace:PandaPlayer.DiscAdder.ViewModels.Interfaces"
+             xmlns:designInstances="clr-namespace:PandaPlayer.DiscAdder.Views.DesignInstances"
              mc:Ignorable="d" 
-             d:DataContext="{d:DesignInstance interfaces:IAddToLibraryViewModel}"
+             d:DataContext="{d:DesignInstance designInstances:AddToLibraryDesignData, IsDesignTimeCreatable=True}"
              d:DesignWidth="800" d:DesignHeight="400">
 
     <Grid>
@@ -26,6 +26,6 @@
         </Grid>
 
         <TextBox Grid.Row="2" x:Name="TextBoxProgressMessages" Margin="0,10,0,0" BorderThickness="2" BorderBrush="{DynamicResource MaterialDesignDivider}"
-                 TextWrapping="NoWrap" IsReadOnly="True" Text="{Binding ProgressMessages}" TextChanged="TextBoxProgressMessages_OnTextChanged" />
+                 VerticalContentAlignment="Top" TextWrapping="NoWrap" IsReadOnly="True" Text="{Binding ProgressMessages}" TextChanged="TextBoxProgressMessages_OnTextChanged" />
     </Grid>
 </UserControl>
