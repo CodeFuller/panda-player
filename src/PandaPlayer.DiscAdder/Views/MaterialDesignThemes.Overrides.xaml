@@ -33,10 +33,17 @@
 
     <Style x:Key="MaterialDesignDataGridCell" BasedOn="{StaticResource MaterialDesignDataGridCell}" TargetType="{x:Type DataGridCell}">
         <Setter Property="materialDesign:DataGridAssist.CellPadding" Value="1" />
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
     </Style>
 
     <Style x:Key="DiscAdderCenterAlignmentDataGridCell" TargetType="{x:Type DataGridCell}" BasedOn="{StaticResource MaterialDesignDataGridCell}">
         <Setter Property="HorizontalContentAlignment" Value="Center" />
+        <Style.Triggers>
+            <Trigger Property="IsEditing" Value="True">
+                <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                <Setter Property="TextBlock.TextAlignment" Value="Center" />
+            </Trigger>
+        </Style.Triggers>
     </Style>
 
 </ResourceDictionary>
