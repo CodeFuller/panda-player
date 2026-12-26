@@ -13,11 +13,11 @@
     </Style>
 
     <Style x:Key="CenterAlignmentDataGridCell" TargetType="DataGridCell" BasedOn="{StaticResource InvisibleFocusDataGridCell}">
-        <Setter Property="TextBlock.TextAlignment" Value="Center"/>
+        <Setter Property="HorizontalContentAlignment" Value="Center"/>
     </Style>
 
     <Style x:Key="RightAlignmentDataGridCell" TargetType="DataGridCell" BasedOn="{StaticResource InvisibleFocusDataGridCell}">
-        <Setter Property="TextBlock.TextAlignment" Value="Right"/>
+        <Setter Property="HorizontalContentAlignment" Value="Right"/>
     </Style>
 
 </ResourceDictionary>

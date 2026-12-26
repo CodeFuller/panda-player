@@ -15,7 +15,7 @@
             <DataGridTextColumn Header="Track" Binding="{Binding Track}" >
                 <DataGridTextColumn.CellStyle>
                     <Style TargetType="DataGridCell" BasedOn="{StaticResource MaterialDesignDataGridCell}">
-                        <Setter Property="TextBlock.TextAlignment" Value="Center"/>
+                        <Setter Property="HorizontalContentAlignment" Value="Center"/>
                     </Style>
                 </DataGridTextColumn.CellStyle>
             </DataGridTextColumn>
