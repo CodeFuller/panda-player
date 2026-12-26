@@ -26,8 +26,7 @@
             </DataGridTextColumn>
             <DataGridTextColumn Header="Type" IsReadOnly="True" Binding="{Binding DiscTypeTitle}">
                 <DataGridTextColumn.CellStyle>
-                    <Style TargetType="DataGridCell" BasedOn="{StaticResource MaterialDesignDataGridCell}">
-                        <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                    <Style TargetType="DataGridCell" BasedOn="{StaticResource DiscAdderCenterAlignmentDataGridCell}">
                         <Style.Triggers>
                             <DataTrigger Binding="{Binding WarnAboutDiscType}" Value="True">
                                 <Setter Property="Background" Value="Yellow" />
@@ -77,8 +76,7 @@
             </DataGridTextColumn>
             <DataGridTextColumn Header="Year" Binding="{Binding Year}" >
                 <DataGridTextColumn.CellStyle>
-                    <Style TargetType="DataGridCell" BasedOn="{StaticResource MaterialDesignDataGridCell}">
-                        <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                    <Style TargetType="DataGridCell" BasedOn="{StaticResource DiscAdderCenterAlignmentDataGridCell}">
                         <Setter Property="IsEnabled" Value="{Binding YearIsEditable}" />
                         <Style.Triggers>
                             <DataTrigger Binding="{Binding WarnAboutYear}" Value="True">

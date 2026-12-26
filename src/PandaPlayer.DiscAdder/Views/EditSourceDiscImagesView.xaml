@@ -26,13 +26,7 @@
                   ColumnHeaderStyle="{StaticResource DiscAdderDataGridColumnHeaderStyle}" CellStyle="{StaticResource MaterialDesignDataGridCell}">
             <DataGrid.Columns>
                 <DataGridTextColumn Header="Source File" Width="3*" Binding="{Binding SourceImageFilePath}" />
-                <DataGridTextColumn Header="Image Type" Width="1*" Binding="{Binding ImageType}">
-                    <DataGridTextColumn.CellStyle>
-                        <Style TargetType="DataGridCell" BasedOn="{StaticResource MaterialDesignDataGridCell}">
-                            <Setter Property="HorizontalContentAlignment" Value="Center"/>
-                        </Style>
-                    </DataGridTextColumn.CellStyle>
-                </DataGridTextColumn>
+                <DataGridTextColumn Header="Image Type" Width="1*" Binding="{Binding ImageType}" CellStyle="{StaticResource DiscAdderCenterAlignmentDataGridCell}" />
                 <DataGridTextColumn Header="Image Status" Width="2*" Binding="{Binding ImageStatus}">
                     <DataGridTextColumn.CellStyle>
                         <Style TargetType="DataGridCell" BasedOn="{StaticResource MaterialDesignDataGridCell}">

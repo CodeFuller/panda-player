@@ -35,4 +35,8 @@
         <Setter Property="materialDesign:DataGridAssist.CellPadding" Value="1" />
     </Style>
 
+    <Style x:Key="DiscAdderCenterAlignmentDataGridCell" TargetType="{x:Type DataGridCell}" BasedOn="{StaticResource MaterialDesignDataGridCell}">
+        <Setter Property="HorizontalContentAlignment" Value="Center" />
+    </Style>
+
 </ResourceDictionary>
