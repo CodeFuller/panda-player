@@ -23,8 +23,6 @@ stages:
     displayName: Build
     workspace:
       clean: all
-    variables:
-      disable.coverage.autogenerate: true
     steps:
     - powershell: |
         $appVersion = ([xml](Get-Content 'src/PandaPlayer/PandaPlayer.csproj')).Project.PropertyGroup | ForEach-Object { $_.Version } |  Where-Object { $_ }
@@ -70,21 +68,10 @@ stages:
         projects: PandaPlayer.sln
         arguments: --no-build --configuration Release --collect:"XPlat Code Coverage"
 
-    - task: reportgenerator@5
-      displayName: Merge Code Coverage Reports
-      inputs:
-        reports: $(Agent.TempDirectory)/**/coverage.cobertura.xml
-        sourcedirs: $(Build.SourcesDirectory)
-        targetdir: $(Build.ArtifactStagingDirectory)/TestResults/merged
-        reporttypes: HtmlInline_AzurePipelines;Cobertura
-        verbosity: Verbose
-
-    - task: PublishCodeCoverageResults@1
+    - task: PublishCodeCoverageResults@2
       displayName: Publish Code Coverage
       inputs:
-        codeCoverageTool: Cobertura
-        summaryFileLocation: $(Build.ArtifactStagingDirectory)/TestResults/merged/Cobertura.xml
-        reportDirectory: $(Build.ArtifactStagingDirectory)/TestResults/merged
+        summaryFileLocation: $(Agent.TempDirectory)/**/coverage.cobertura.xml
         failIfCoverageEmpty: true
 
     - task: DotNetCoreCLI@2
